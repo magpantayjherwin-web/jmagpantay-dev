@@ -1,0 +1,199 @@
+/* ============================================
+   STANDARDIZED BUTTON STYLES FOR ENTIRE SYSTEM
+   Use these classes consistently across all pages
+   ============================================ */
+
+/* PRIMARY BUTTON - Blue Gradient */
+.btn-primary {
+    font-size: 0.9rem !important;
+    padding: 0.625rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+    border: none !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25) !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35) !important;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+}
+
+.btn-primary:active,
+.btn-primary:focus {
+    transform: translateY(0) !important;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25) !important;
+    outline: none !important;
+}
+
+/* OUTLINE DARK BUTTON - Dark Border (for light backgrounds) */
+.btn-outline-dark {
+    font-size: 0.9rem !important;
+    padding: 0.625rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    border: 1.5px solid #1f2937 !important;
+    color: #1f2937 !important;
+    background: white !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.btn-outline-dark:hover {
+    background: #1f2937 !important;
+    color: white !important;
+    transform: translateY(-1px) !important;
+    border-color: #1f2937 !important;
+}
+
+.btn-outline-dark:active,
+.btn-outline-dark:focus {
+    background: #1f2937 !important;
+    color: white !important;
+    border-color: #1f2937 !important;
+    outline: none !important;
+}
+
+/* OUTLINE LIGHT BUTTON - White Border (for dark backgrounds) */
+.btn-outline-light {
+    font-size: 0.9rem !important;
+    padding: 0.625rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    border: 1.5px solid white !important;
+    color: white !important;
+    background: transparent !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.btn-outline-light:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: white !important;
+    transform: translateY(-1px) !important;
+    border-color: white !important;
+}
+
+.btn-outline-light:active,
+.btn-outline-light:focus {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: white !important;
+    border-color: white !important;
+    outline: none !important;
+}
+
+/* SECONDARY BUTTON - Gray */
+.btn-secondary {
+    font-size: 0.9rem !important;
+    padding: 0.625rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    background: #6b7280 !important;
+    border: none !important;
+    color: white !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.btn-secondary:hover {
+    background: #4b5563 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* SUCCESS BUTTON - Green */
+.btn-success {
+    font-size: 0.9rem !important;
+    padding: 0.625rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    background: #10b981 !important;
+    border: none !important;
+    color: white !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.btn-success:hover {
+    background: #059669 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* DANGER BUTTON - Red */
+.btn-danger {
+    font-size: 0.9rem !important;
+    padding: 0.625rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    background: #ef4444 !important;
+    border: none !important;
+    color: white !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.btn-danger:hover {
+    background: #dc2626 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* WARNING BUTTON - Yellow */
+.btn-warning {
+    font-size: 0.9rem !important;
+    padding: 0.625rem 1.5rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    background: #f59e0b !important;
+    border: none !important;
+    color: white !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.btn-warning:hover {
+    background: #d97706 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* BUTTON SIZES */
+.btn-small {
+    font-size: 0.8rem !important;
+    padding: 0.5rem 1rem !important;
+}
+
+.btn-large {
+    font-size: 1rem !important;
+    padding: 0.75rem 2rem !important;
+}
+
+/* DISABLED BUTTON STATE */
+.btn:disabled,
+.btn-primary:disabled,
+.btn-secondary:disabled,
+.btn-outline-dark:disabled,
+.btn-outline-light:disabled {
+    opacity: 0.5 !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+}
+
+.btn:disabled:hover,
+.btn-primary:disabled:hover,
+.btn-secondary:disabled:hover,
+.btn-outline-dark:disabled:hover,
+.btn-outline-light:disabled:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* BUTTON WITH ICONS */
+.btn i {
+    margin-right: 0.5rem;
+}
+
+.btn i:only-child {
+    margin-right: 0;
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF5722;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E64A19;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="skin5">
+      <stop offset="0%" style="stop-color:#F5D0C5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8BDB0;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="300" fill="url(#bg5)"/>
+  
+  <!-- Shoulders/Lab Coat -->
+  <path d="M 80 220 Q 150 190, 220 220 L 220 300 L 80 300 Z" fill="#FFFFFF"/>
+  
+  <!-- Neck -->
+  <ellipse cx="150" cy="195" rx="25" ry="35" fill="url(#skin5)"/>
+  
+  <!-- Head -->
+  <ellipse cx="150" cy="140" rx="56" ry="66" fill="url(#skin5)"/>
+  
+  <!-- Hair - short, professional -->
+  <ellipse cx="150" cy="98" rx="59" ry="44" fill="#4A3728"/>
+  <path d="M 91 120 Q 150 78, 209 120" fill="#4A3728"/>
+  
+  <!-- Ears -->
+  <ellipse cx="94" cy="145" rx="12" ry="18" fill="#E8BDB0"/>
+  <ellipse cx="206" cy="145" rx="12" ry="18" fill="#E8BDB0"/>
+  
+  <!-- Eyes - confident -->
+  <ellipse cx="128" cy="140" rx="8" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="172" cy="140" rx="8" ry="10" fill="#FFFFFF"/>
+  <circle cx="128" cy="142" r="5" fill="#3E2723"/>
+  <circle cx="172" cy="142" r="5" fill="#3E2723"/>
+  <circle cx="129" cy="141" r="2" fill="#FFFFFF"/>
+  <circle cx="173" cy="141" r="2" fill="#FFFFFF"/>
+  
+  <!-- Eyebrows - strong -->
+  <path d="M 113 127 Q 128 124, 143 127" stroke="#4A3728" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M 157 127 Q 172 124, 187 127" stroke="#4A3728" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <path d="M 150 155 L 145 169 L 155 169 Z" fill="#D9AFA0" opacity="0.6"/>
+  
+  <!-- Mouth - friendly smile -->
+  <path d="M 134 181 Q 150 186, 166 181" stroke="#C4988A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Facial hair - subtle beard shadow -->
+  <ellipse cx="150" cy="185" rx="40" ry="25" fill="#4A3728" opacity="0.08"/>
+  
+  <!-- Collar -->
+  <path d="M 125 220 L 130 235 L 150 225 L 170 235 L 175 220" stroke="#D0D0D0" stroke-width="2" fill="#FFFFFF"/>
+  
+  <!-- ID Badge -->
+  <rect x="160" y="238" width="38" height="25" rx="2" fill="#FFFFFF" stroke="#FF5722" stroke-width="2"/>
+  <rect x="163" y="241" width="10" height="10" rx="1" fill="#FF5722"/>
+  <line x1="176" y1="244" x2="193" y2="244" stroke="#FF5722" stroke-width="1.5"/>
+  <line x1="176" y1="248" x2="190" y2="248" stroke="#FF5722" stroke-width="1"/>
+  <line x1="163" y1="254" x2="193" y2="254" stroke="#CCCCCC" stroke-width="1"/>
+  <line x1="163" y1="258" x2="185" y2="258" stroke="#CCCCCC" stroke-width="1"/>
+  
+  <!-- Stethoscope -->
+  <path d="M 120 245 Q 115 265, 120 285" stroke="#E64A19" stroke-width="4" fill="none"/>
+  <circle cx="120" cy="290" r="8" fill="none" stroke="#E64A19" stroke-width="3"/>
+  <path d="M 120 245 Q 130 240, 140 240" stroke="#E64A19" stroke-width="3" fill="none"/>
+  
+  <!-- Shading -->
+  <ellipse cx="150" cy="175" rx="36" ry="15" fill="#000000" opacity="0.05"/>
+</svg>

@@ -1,0 +1,113 @@
+/* =====================================================
+   HERO FEATURES CARDS - FORCE ALIGNMENT FIX
+   Ensures the 3 stat cards are perfectly aligned
+   ===================================================== */
+
+/* Hero Features Container - Force Grid Layout */
+.hero .hero-features,
+.hero-features {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 1.5rem !important;
+    max-width: 750px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+/* Individual Feature Card - Perfect Alignment */
+.hero .hero-feature,
+.hero-feature {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    gap: 0.5rem !important;
+    padding: 1.5rem 1rem !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px) !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    transition: all 0.3s ease !important;
+    min-height: 140px !important;
+    box-sizing: border-box !important;
+}
+
+.hero .hero-feature:hover,
+.hero-feature:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    transform: translateY(-3px) !important;
+    border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Icon - Centered */
+.hero .hero-feature i,
+.hero-feature i {
+    font-size: 1.75rem !important;
+    color: #ffd700 !important;
+    margin-bottom: 0.5rem !important;
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+/* Feature Text Container */
+.hero .hero-feature-text,
+.hero-feature-text {
+    text-align: center !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+}
+
+/* Number - Large and Bold */
+.hero .hero-feature-text strong,
+.hero-feature-text strong {
+    display: block !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    margin-bottom: 0.25rem !important;
+    line-height: 1 !important;
+    color: white !important;
+    text-align: center !important;
+    width: 100% !important;
+}
+
+/* Label Text */
+.hero .hero-feature-text span,
+.hero-feature-text span {
+    font-size: 0.875rem !important;
+    opacity: 0.9 !important;
+    font-weight: 400 !important;
+    display: block !important;
+    color: white !important;
+    text-align: center !important;
+    width: 100% !important;
+}
+
+/* Mobile Responsive - Stack Vertically */
+@media (max-width: 768px) {
+    .hero .hero-features,
+    .hero-features {
+        grid-template-columns: 1fr !important;
+        max-width: 300px !important;
+        gap: 1rem !important;
+    }
+    
+    .hero .hero-feature,
+    .hero-feature {
+        min-height: auto !important;
+        padding: 1.25rem 1rem !important;
+    }
+}
+
+/* Desktop - Ensure 3 columns */
+@media (min-width: 769px) {
+    .hero .hero-features,
+    .hero-features {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<queue>
+  <item id="2">
+    <queue_number>2</queue_number>
+    <user_id>5</user_id>
+    <doctor_id>2</doctor_id>
+    <status>completed</status>
+    <timestamp>2025-12-11 19:16:40</timestamp>
+  </item>
+  <item id="3">
+    <user_id>5</user_id>
+    <doctor_id>1</doctor_id>
+    <queue_number>1</queue_number>
+    <status>completed</status>
+    <timestamp>2025-12-12 06:55:30</timestamp>
+  </item>
+<item id="4"><user_id>5</user_id><doctor_id>1</doctor_id><queue_number>2</queue_number><status>completed</status><timestamp>2025-12-12 07:20:02</timestamp></item><item id="5"><user_id>5</user_id><doctor_id>1</doctor_id><queue_number>1</queue_number><status>completed</status><timestamp>2025-12-12 07:28:31</timestamp></item><item id="6"><user_id>5</user_id><doctor_id>4</doctor_id><queue_number>1</queue_number><status>waiting</status><timestamp>2025-12-12 12:03:42</timestamp></item><item id="7"><user_id>4</user_id><doctor_id>1</doctor_id><queue_number>1</queue_number><status>in-consultation</status><timestamp>2025-12-14 15:18:50</timestamp></item></queue>

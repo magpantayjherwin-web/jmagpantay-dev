@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doctors>
+  <doctor id="1">
+    <user_id>2</user_id>
+    <name>Dr. John Smith</name>
+    <specialization>General Medicine</specialization>
+    <room_number>101</room_number>
+    <status>available</status>
+  </doctor>
+  <doctor id="2">
+    <user_id>3</user_id>
+    <name>Dr. Sarah Johnson</name>
+    <specialization>Cardiology</specialization>
+    <room_number>102</room_number>
+    <status>available</status>
+  </doctor>
+  <doctor id="3">
+    <user_id>0</user_id>
+    <name>Dr. Michael Chen</name>
+    <specialization>Pediatrics</specialization>
+    <room_number>103</room_number>
+    <status>available</status>
+  </doctor>
+  <doctor id="4">
+    <user_id>0</user_id>
+    <name>Dr. Maria Garcia</name>
+    <specialization>Dermatology</specialization>
+    <room_number>104</room_number>
+    <status>available</status>
+  </doctor>
+</doctors>

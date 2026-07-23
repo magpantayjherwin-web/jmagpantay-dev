@@ -1,0 +1,8 @@
+﻿This is a placeholder for the clinic map image.
+In production, replace this with an actual clinic floor plan showing:
+- Room 101: Dr. John Smith (General Medicine)
+- Room 102: Dr. Sarah Johnson (Cardiology)
+- Room 103: Dr. Michael Chen (Pediatrics)
+- Room 104: Dr. Maria Garcia (Dermatology)
+
+You can use the design inspiration from: https://busy.bar/?ref=landingfolio

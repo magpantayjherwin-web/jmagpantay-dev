@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+  <user id="1">
+    <name>Admin User</name>
+    <email>admin@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>admin</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="2">
+    <name>Dr. John Smith</name>
+    <email>doctor1@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>doctor</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="3">
+    <name>Dr. Sarah Johnson</name>
+    <email>doctor2@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>doctor</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="4">
+    <name>Patient One</name>
+    <email>patient1@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>patient</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="5">
+    <name>Patient Two</name>
+    <email>patient2@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>patient</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="6">
+    <name>Dr jherwin</name>
+    <email>doctor3@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>doctor</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+</users>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+  <user id="1">
+    <name>Admin User</name>
+    <email>admin@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>admin</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="2">
+    <name>Dr. John Smith</name>
+    <email>doctor1@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>doctor</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="3">
+    <name>Dr. Sarah Johnson</name>
+    <email>doctor2@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>doctor</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="4">
+    <name>Patient One</name>
+    <email>patient1@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>patient</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="5">
+    <name>Patient Two</name>
+    <email>patient2@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <role>patient</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  <user id="6">
+    <name>Dr. Michael Chen</name>
+    <email>michael@test.com</email>
+    <password>$2y$10$78OySF5XsiOC6AZoTRGSg.j3pdo02t5dKMWMEM6tu795U6sL13b6a</password>
+    <role>doctor</role>
+    <verified>yes</verified>
+    <status>active</status>
+    <created_at>2024-01-01 10:00:00</created_at>
+  </user>
+  <user id="7">
+    <name>Dr. Maria Garcia</name>
+    <email>maria@test.com</email>
+    <password>$2y$10$18vTEzxtoel5dNyyCCFVwOcDIHNzu2/x5FNCM.THP/jzzEjhx0n.W</password>
+    <role>doctor</role>
+    <verified>yes</verified>
+    <status>active</status>
+    <created_at>2024-01-01 11:00:00</created_at>
+  </user>
+  <user id="8">
+    <name>Facebook Demo User</name>
+    <email>facebook.demo@clinic.com</email>
+    <password>$2y$10$wFiSc2XArBL9REVJ3wqhOOt3vK7wmbDu7V1gG2B3y4UuPDmbJcRWy</password>
+    <role>patient</role>
+    <verified>yes</verified>
+    <oauth_provider>facebook</oauth_provider>
+    <oauth_id>fb_demo_1765820634</oauth_id>
+  </user>
+  <user id="9">
+    <name>Google Demo User</name>
+    <email>google.demo@clinic.com</email>
+    <password>$2y$10$N1v6V5YhWa3kYWA2I9H6uumqf2gesiL5O83kRSbED5fDmIS46a6D2</password>
+    <role>patient</role>
+    <verified>yes</verified>
+    <oauth_provider>google</oauth_provider>
+    <oauth_id>google_demo_1765820669</oauth_id>
+  </user>
+  <user id="10">
+    <name>wewen</name>
+    <email>wen@gmail.com</email>
+    <password>$2y$10$KA/2eYuNdXHPHov5MD7Iy.ln/mvQYmDodpVvGVuah1QuCqr6RrBNG</password>
+    <role>patient</role>
+    <verified>yes</verified>
+    <verification_code/>
+  </user>
+  
+</users>

@@ -1,0 +1,205 @@
+/* ========================================
+   FINAL NAVIGATION FIX - MAXIMUM PRIORITY
+   This file loads LAST to override everything
+   ======================================== */
+
+/* Desktop ONLY - Force proper navigation layout */
+@media (min-width: 769px) {
+    /* Use a single variable so left/right edge spacing match */
+    body .navbar, html body .navbar { --nav-edge-pad: 2.25rem; }
+    /* Ensure SCROLLED state keeps the exact right margin too */
+    body .navbar.scrolled,
+    html body .navbar.scrolled {
+        padding: 0 var(--nav-edge-pad, 2.25rem) !important;
+    }
+    body .navbar.scrolled .nav-container,
+    html body .navbar.scrolled .nav-container {
+        padding: 1rem var(--nav-edge-pad, 2.25rem) !important;
+    }
+    body .navbar.scrolled .nav-buttons,
+    html body .navbar.scrolled .nav-buttons {
+        padding-right: 0 !important; /* container handles 1in */
+        margin-left: auto !important;
+        flex-wrap: nowrap !important;
+    }
+    /* Navigation container - FLEXBOX layout */
+    body .navbar,
+    body nav.navbar,
+    html body .navbar {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        background: rgba(255, 255, 255, 0.95) !important;
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08) !important;
+        z-index: 1000 !important;
+        padding: 0 var(--nav-edge-pad, 2.25rem) !important; /* symmetric left/right */
+    }
+    
+    /* Centered header using 3-column grid: [logo] [menu centered] [buttons] */
+    body .navbar .nav-container,
+    body nav.navbar .nav-container,
+    html body .navbar .nav-container {
+        max-width: 100% !important;
+        width: 100% !important;
+        margin: 0 auto !important;
+        padding: 1rem var(--nav-edge-pad, 2.25rem) !important;
+        display: grid !important;
+        grid-template-columns: 1fr auto 1fr !important; /* equal left/right columns so menu is centered to viewport */
+        grid-template-areas: 'logo menu buttons' !important;
+        align-items: center !important;
+        position: relative !important;
+    }
+    
+    /* Logo - Left side */
+    body .navbar .nav-logo, 
+    body .navbar .nav-logo { justify-self: start !important; } 
+    body .navbar .nav-logo,
+    body .navbar .nav-logo { grid-area: logo !important; }
+    body nav .nav-logo,
+    html body .navbar .nav-logo {
+        display: flex !important;
+        align-items: center !important;
+        gap: 0.75rem !important;
+        font-size: 1.35rem !important;
+        font-weight: 700 !important;
+        color: #4a90e2 !important;
+        flex-shrink: 0 !important;
+        margin-right: 2rem !important; /* avoid squeezing right buttons */
+        min-width: 220px !important;
+    }
+    
+    /* Menu - CENTER with balanced spacing */
+    body .navbar .nav-menu, 
+    body .navbar #navMenu { grid-area: menu !important; } 
+    body .navbar .nav-menu,
+    body nav .nav-menu,
+    body .navbar #navMenu,
+    html body .navbar .nav-menu,
+    html body nav .nav-menu {
+        display: flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        flex: 0 0 auto !important; /* do not stretch, keep intrinsic width */
+        gap: 1rem !important; /* tighter desktop spacing */
+        align-items: center !important;
+        justify-content: center !important;
+        justify-self: center !important; /* center within middle grid column */
+        list-style: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        position: static !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        transform: none !important;
+        transition: none !important;
+        min-width: max-content !important;
+    }
+    
+    /* Menu links */
+    body .navbar .nav-menu .nav-link,
+    body nav .nav-menu .nav-link,
+    html body .navbar .nav-menu .nav-link {
+        display: inline-block !important;
+        color: #2d3748 !important;
+        text-decoration: none !important;
+        font-weight: 500 !important;
+        font-size: 0.95rem !important;
+        padding: 0.5rem 1rem !important;
+        white-space: nowrap !important;
+        position: relative !important;
+        transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transition: color 0.3s ease !important;
+    }
+    
+    /* Hover effect - underline animation */
+    body .navbar .nav-menu .nav-link::after,
+    body nav .nav-menu .nav-link::after,
+    html body .navbar .nav-menu .nav-link::after {
+        content: '' !important;
+        position: absolute !important;
+        bottom: 0 !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: 0 !important;
+        height: 2px !important;
+        background: #4a90e2 !important;
+        transition: width 0.3s ease !important;
+    }
+    
+    body .navbar .nav-menu .nav-link:hover,
+    html body .navbar .nav-menu .nav-link:hover {
+        color: #4a90e2 !important;
+    }
+    
+    body .navbar .nav-menu .nav-link:hover::after,
+    html body .navbar .nav-menu .nav-link:hover::after {
+        width: 80% !important;
+    }
+    
+    /* Buttons - Right side */
+    body .navbar .nav-buttons { grid-area: buttons !important; }
+    body .navbar .nav-buttons { justify-self: end !important; }
+    body .navbar .nav-buttons,
+    body nav .nav-buttons,
+    html body .navbar .nav-buttons {
+        display: flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        gap: 0.75rem !important;
+        align-items: center !important;
+        flex-shrink: 0 !important;
+        min-width: 250px !important;
+        justify-content: flex-end !important;
+        position: static !important; /* back to normal flow */
+        margin-left: auto !important; /* push to the right */
+        padding-right: 0 !important; /* container handles 1in */
+    }
+
+    /* Ensure logout has additional right spacing */
+    body .navbar .nav-buttons .btn-outline-dark[onclick="logout()"] {
+        margin-right: 0 !important; /* container 1in padding ensures final gap */
+    }
+    
+    /* Hamburger - Hidden on desktop */
+    body .navbar .hamburger,
+    body nav .hamburger,
+    html body .navbar .hamburger {
+        display: none !important;
+    }
+}
+
+/* Desktop fine-tune: balance visuals and center menu precisely */
+    body .navbar .nav-logo { margin-right: 1rem !important; }
+    body .navbar .nav-buttons { gap: 0.5rem !important; }
+
+    /* Absolute center the menu regardless of left/right widths */
+    body .navbar .nav-container { position: relative !important; }
+    body .navbar #navMenu,
+    body .navbar .nav-menu {
+        position: absolute !important;
+        left: 50% !important;
+        top: 50% !important;
+        transform: translate(-50%, -50%) !important; /* center horizontally and vertically */
+        width: max-content !important;
+        margin: 0 auto !important;
+        z-index: 2 !important;
+    }
+
+/* Mobile - Keep mobile functionality */
+@media (max-width: 768px) {
+    body .navbar .hamburger,
+    html body .navbar .hamburger {
+        display: flex !important;
+    }
+    
+    body .navbar .nav-menu:not(.active),
+    body .navbar .nav-buttons:not(.active),
+    html body .navbar .nav-menu:not(.active),
+    html body .navbar .nav-buttons:not(.active) {
+        display: none !important;
+    }
+}

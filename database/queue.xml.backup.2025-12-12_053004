@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<queue>
+  <item id="2">
+    <queue_number>2</queue_number>
+    <user_id>5</user_id>
+    <doctor_id>2</doctor_id>
+    <status>waiting</status>
+    <timestamp>2025-12-11 19:16:40</timestamp>
+  </item>
+  <item id="3">
+    <queue_number>1</queue_number>
+    <user_id>4</user_id>
+    <doctor_id>1</doctor_id>
+    <status>cancelled</status>
+    <timestamp>2025-12-12 05:26:44</timestamp>
+  </item>
+</queue>

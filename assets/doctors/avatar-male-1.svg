@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <!-- Gradient for professional background -->
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2C5AA0;stop-opacity:1" />
+    </linearGradient>
+    <!-- Skin tone gradient -->
+    <radialGradient id="skin1">
+      <stop offset="0%" style="stop-color:#FDBCB4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F0A89F;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="300" fill="url(#bg1)"/>
+  
+  <!-- Shoulders/Lab Coat -->
+  <path d="M 80 220 Q 150 190, 220 220 L 220 300 L 80 300 Z" fill="#FFFFFF"/>
+  
+  <!-- Neck -->
+  <ellipse cx="150" cy="195" rx="25" ry="35" fill="url(#skin1)"/>
+  
+  <!-- Head -->
+  <ellipse cx="150" cy="140" rx="55" ry="65" fill="url(#skin1)"/>
+  
+  <!-- Hair -->
+  <ellipse cx="150" cy="100" rx="58" ry="45" fill="#2C3E50"/>
+  <path d="M 92 120 Q 150 80, 208 120" fill="#2C3E50"/>
+  
+  <!-- Ears -->
+  <ellipse cx="95" cy="145" rx="12" ry="18" fill="#F0A89F"/>
+  <ellipse cx="205" cy="145" rx="12" ry="18" fill="#F0A89F"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="130" cy="140" rx="8" ry="10" fill="#FFFFFF"/>
+  <ellipse cx="170" cy="140" rx="8" ry="10" fill="#FFFFFF"/>
+  <circle cx="130" cy="142" r="5" fill="#2C3E50"/>
+  <circle cx="170" cy="142" r="5" fill="#2C3E50"/>
+  <circle cx="131" cy="141" r="2" fill="#FFFFFF"/>
+  <circle cx="171" cy="141" r="2" fill="#FFFFFF"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 115 128 Q 130 125, 145 128" stroke="#2C3E50" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 155 128 Q 170 125, 185 128" stroke="#2C3E50" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <path d="M 150 155 L 145 168 L 155 168 Z" fill="#E89B8F" opacity="0.6"/>
+  
+  <!-- Mouth -->
+  <path d="M 135 180 Q 150 185, 165 180" stroke="#C97064" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Collar -->
+  <path d="M 125 220 L 130 235 L 150 225 L 170 235 L 175 220" stroke="#D0D0D0" stroke-width="2" fill="#FFFFFF"/>
+  
+  <!-- Stethoscope -->
+  <path d="M 180 240 Q 185 260, 180 280" stroke="#2C5AA0" stroke-width="4" fill="none"/>
+  <circle cx="180" cy="285" r="8" fill="none" stroke="#2C5AA0" stroke-width="3"/>
+  <path d="M 180 240 Q 170 235, 160 235" stroke="#2C5AA0" stroke-width="3" fill="none"/>
+  
+  <!-- Subtle shading -->
+  <ellipse cx="150" cy="175" rx="35" ry="15" fill="#000000" opacity="0.05"/>
+</svg>
